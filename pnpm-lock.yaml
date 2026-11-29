@@ -18,7 +18,7 @@ importers:
         specifier: ^11.2.0
         version: 11.2.0
       unpdf:
-        specifier: ^2.2.2
+        specifier: ^2.2.3
         version: 2.2.3
     devDependencies:
       '@biomejs/biome':
