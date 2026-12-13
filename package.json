@@ -39,6 +39,6 @@
     "@mizchi/readability": "^0.7.7",
     "openai": "^7.72.0",
     "preact": "^11.3.0",
-    "unpdf": "^2.2.3"
+    "unpdf": "^3.0.0"
   }
 }
