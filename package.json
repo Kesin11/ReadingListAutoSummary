@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@mizchi/readability": "^0.7.7",
-    "openai": "^7.76.0",
+    "openai": "^7.77.0",
     "preact": "^11.3.0",
     "unpdf": "^3.1.0"
   }
