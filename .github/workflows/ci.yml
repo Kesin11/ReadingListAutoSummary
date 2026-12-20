@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Install mise tools (node + pnpm)
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.2
 
       - name: Get pnpm store path
         id: pnpm-store
@@ -59,7 +59,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Install mise tools (node + pnpm)
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.2
 
       - name: Get pnpm store path
         id: pnpm-store
