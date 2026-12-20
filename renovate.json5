@@ -8,6 +8,7 @@
     'schedule:weekends',
     ':prHourlyLimit4',
   ],
+  platformAutomerge: true,
   packageRules: [
     {
       matchPackageNames: [
