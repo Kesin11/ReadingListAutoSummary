@@ -1,3 +1,5 @@
 allowBuilds:
   "@tailwindcss/oxide": false
   esbuild: false
+overrides:
+  vite-prerender-plugin>node-html-parser: 9.0.22
