@@ -30,11 +30,7 @@ export type ValidatedSettings = Settings & { readonly validated: true };
 
 export type SessionTrigger = "scheduled" | "manual";
 export type SessionLogStep =
-  | "extract"
-  | "summarize"
-  | "post-slack"
-  | "mark-as-read"
-  | "increment-quota";
+  "extract" | "summarize" | "post-slack" | "mark-as-read" | "increment-quota";
 
 export interface SessionLogEvent {
   type:
